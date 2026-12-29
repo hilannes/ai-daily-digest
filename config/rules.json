@@ -1,0 +1,185 @@
+{
+  "http": {
+    "user_agent": "ai-daily-digest/1.0 (personal feed reader)",
+    "timeout_seconds": 20,
+    "same_host_delay_seconds": 2,
+    "page_fetch_limit": 60
+  },
+  "filter": {
+    "ai_keywords": [
+      "ai",
+      "a.i.",
+      "artificial intelligence",
+      "llm",
+      "llms",
+      "gpt",
+      "chatgpt",
+      "claude",
+      "gemini",
+      "openai",
+      "anthropic",
+      "deepmind",
+      "deepseek",
+      "qwen",
+      "mistral",
+      "machine learning",
+      "neural",
+      "generative",
+      "copilot",
+      "chatbot",
+      "language model",
+      "language models",
+      "agentic",
+      "diffusion model",
+      "inference"
+    ],
+    "exclude": [
+      "sponsored",
+      "advertorial",
+      "paid partnership",
+      "presented by"
+    ]
+  },
+  "score": {
+    "weights": {
+      "cross_source": 35,
+      "heat": 25,
+      "authority": 25,
+      "recency": 15
+    },
+    "threshold": 45,
+    "cross_source_steps": [
+      0,
+      0.6,
+      1.0
+    ],
+    "heat_full": {
+      "hacker_news": 500,
+      "hf_papers": 100
+    },
+    "comment_weight": 0.5,
+    "recency_full_hours": 24,
+    "similarity": 0.13,
+    "min_shared_title_words": 1,
+    "lead_chars": 600
+  },
+  "text": {
+    "min_chars": 600,
+    "max_chars_in_prompt": 6000
+  },
+  "select": {
+    "themes": 3,
+    "min_sources_per_theme": 2,
+    "history_issues": 5,
+    "max_briefs": 8,
+    "domains": [
+      "模型发布",
+      "AI 代理",
+      "安全与对齐",
+      "行业动态",
+      "开发工具",
+      "研究前沿",
+      "产品应用",
+      "开源生态",
+      "政策监管",
+      "劳动力影响"
+    ],
+    "angles": [
+      "事件经过",
+      "数据对比",
+      "多方说法",
+      "机制解释",
+      "人物与机构"
+    ]
+  },
+  "write": {
+    "title_max_chars": 32,
+    "theme_chars": [
+      260,
+      480
+    ],
+    "brief_chars": [
+      30,
+      110
+    ],
+    "reading_chars_per_minute": 400,
+    "max_minutes": 6,
+    "max_english_run_words": 12,
+    "banned_words": [
+      "炸裂",
+      "杀疯",
+      "颠覆",
+      "震惊",
+      "重磅",
+      "王炸",
+      "史诗级",
+      "吊打",
+      "碾压",
+      "封神",
+      "遥遥领先",
+      "中国力量",
+      "细思极恐",
+      "划时代",
+      "！"
+    ],
+    "unsupported_phrases": [
+      "网友",
+      "评论区",
+      "社区热议",
+      "引发热议",
+      "业内人士",
+      "有评论指出"
+    ],
+    "model_makers": {
+      "claude": "Anthropic",
+      "gpt": "OpenAI",
+      "gemini": "Google",
+      "deepseek": "DeepSeek",
+      "qwen": "Alibaba"
+    }
+  },
+  "scope": {
+    "policy": "不选以政治人物表态、军事冲突、领土争议为主的内容。政策监管只选有正式文件、直接影响 AI 产品或企业的。",
+    "blocked_en": [
+      "trump",
+      "biden",
+      "xi jinping",
+      "putin",
+      "white house",
+      "world war",
+      "war",
+      "warfare",
+      "military",
+      "taiwan",
+      "invasion",
+      "lethal",
+      "kill"
+    ],
+    "blocked_zh": [
+      "特朗普",
+      "拜登",
+      "习近平",
+      "普京",
+      "白宫",
+      "世界大战",
+      "战争",
+      "军事",
+      "军方",
+      "台湾",
+      "台海",
+      "领土",
+      "入侵",
+      "开战"
+    ],
+    "personal_claims_en": [
+      "employee",
+      "engineer says",
+      "says anthropic engineer",
+      "anthropic engineer",
+      "stealing",
+      "trojan",
+      "wall of shame",
+      "most dangerous people"
+    ]
+  }
+}
