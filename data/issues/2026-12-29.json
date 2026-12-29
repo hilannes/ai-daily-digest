@@ -1,0 +1,877 @@
+{
+ "date": "2026-12-29",
+ "disclosure": "本期内容涉及其开发公司 Anthropic。",
+ "generated_at": "2026-12-29T09:26:07.564045+00:00",
+ "writer": "Claude",
+ "minutes": 4,
+ "counts": {
+  "sources": 23,
+  "fetched": 2119,
+  "candidates": 55,
+  "focus": 15
+ },
+ "themes": [
+  {
+   "domain": "产品应用",
+   "angle": "事件经过",
+   "title": "Anthropic 移除 Claude Desktop 中的设备检测模块",
+   "paragraphs": [
+    {
+     "text": "Anthropic 发布说明称，已从 Claude Desktop 中移除一项反欺诈测试。测试在 12 月 15 日至 27 日运行，涉及不到 10% 的 Free、Pro、Max 和 Ultra 账号，没有在 Team、Enterprise 和 API 账号上运行。此前，有研究者在应用里发现了一个名为 Umber Finch 的加密模块。",
+     "refs": [
+      "ce34833",
+      "c0032b4"
+     ]
+    },
+    {
+     "text": "据 Latent Space 报道，一名用户在离线的 Windows 环境中测试，发现该模块进行了 153 次系统查询，生成一份包含 136 个字段的报告。Anthropic 列出的收集内容包括设备标识、硬件配置、系统安全设置、是否使用 VPN 或代理，以及时区、语言和国家。公司称，测试没有读取聊天、文档或用户输入的内容。",
+     "refs": [
+      "c7d8995",
+      "ce34833"
+     ]
+    },
+    {
+     "text": "Anthropic 解释，测试是为了识别批量注册和转售的账号。它同时承认，这段代码的范围超出了测试所需，本可能接触到并未收集的数据，今后做类似测试时会设法更透明。除法律要求保留的部分外，已收集的数据正在删除。iOS 和 Android 应用中的类似代码也已停用，将在后续更新中移除。",
+     "refs": [
+      "ce34833"
+     ]
+    },
+    {
+     "text": "一名开发者在 GitHub 上发布了检查脚本，可以读取本机记录，判断检测进行到哪一步。开发者提醒，没有找到痕迹，不能证明检测没有运行过。",
+     "refs": [
+      "c0032b4"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "ce34833",
+     "title": "Removing a fraud prevention test from Claude",
+     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+     "source": "Hacker News",
+     "publisher": "support.claude.com",
+     "published_at": "2026-12-29T01:18:53+00:00",
+     "score": 71.0,
+     "score_parts": {
+      "cross_source": 21.0,
+      "heat": 25.0,
+      "authority": 10.0,
+      "recency": 15.0
+     },
+     "pool": "重点关注"
+    },
+    {
+     "id": "c0032b4",
+     "title": "Check if Claude Desktop's hidden device check ran on your computer",
+     "url": "https://github.com/LayoutXML/Umber-Finch-check",
+     "source": "Hacker News",
+     "publisher": "github.com",
+     "published_at": "2026-12-28T20:36:56+00:00",
+     "score": 50.0,
+     "score_parts": {
+      "cross_source": 0,
+      "heat": 25.0,
+      "authority": 10.0,
+      "recency": 15.0
+     },
+     "pool": "重点关注"
+    },
+    {
+     "id": "c7d8995",
+     "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+     "url": "https://latent.space/p/ainews-declaude/",
+     "source": "Latent Space",
+     "publisher": "Latent Space",
+     "published_at": "2026-12-29T06:27:20+00:00",
+     "score": 27.5,
+     "score_parts": {
+      "cross_source": 0,
+      "heat": 0.0,
+      "authority": 12.5,
+      "recency": 15.0
+     },
+     "pool": "值得关注"
+    }
+   ]
+  },
+  {
+   "domain": "行业动态",
+   "angle": "数据对比",
+   "title": "Epoch AI 估算 Nvidia 的 AI 芯片占用 6% 至 9% 的 EUV 产能",
+   "paragraphs": [
+    {
+     "text": "研究机构 Epoch AI 估算，2026 年生产 Nvidia 的 AI 芯片用去全球极紫外光刻产能的 6% 至 9%，2023 年约为 1%。极紫外光刻机只由荷兰公司 ASML 制造，用于印制先进芯片上最精细的结构。",
+     "refs": [
+      "c460595"
+     ]
+    },
+    {
+     "text": "按 Epoch AI 的口径，晶圆每通过一次光刻机算一次曝光。生产这些芯片所需的曝光次数，从 2023 年的约 70 万次增加到 2026 年的 1300 万次，增量中约 60% 来自高带宽内存。同期全球产能大约翻了一番。芯片一侧的增速在放缓，2024 年超过 4 倍，2026 年估计为 1.7 倍，仍高于全球产能的 1.25 倍。2026 年第二季度以后的数字，部分或全部依据销售预测得出。",
+     "refs": [
+      "c460595"
+     ]
+    },
+    {
+     "text": "资产管理公司 Apollo 的首席经济学家给出了算力方面的预测：美国大型 AI 数据中心累计交付的算力，将从 2026 年的 1300 万 H100e 年增加到 2028 年的 7400 万，装机容量从约 1700 万 H100e 增加到 5800 万。",
+     "refs": [
+      "c8deab8"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "c460595",
+     "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+     "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+     "source": "Hacker News",
+     "publisher": "epoch.ai",
+     "published_at": "2026-12-27T13:29:24+00:00",
+     "score": 39.4,
+     "score_parts": {
+      "cross_source": 0,
+      "heat": 25.0,
+      "authority": 10.0,
+      "recency": 4.4
+     },
+     "pool": "值得关注"
+    },
+    {
+     "id": "c8deab8",
+     "title": "US AI Compute to More Than Quintuple by 2028",
+     "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+     "source": "Hacker News",
+     "publisher": "apollo.com",
+     "published_at": "2026-12-27T21:24:28+00:00",
+     "score": 34.8,
+     "score_parts": {
+      "cross_source": 0,
+      "heat": 19.2,
+      "authority": 10.0,
+      "recency": 5.6
+     },
+     "pool": "值得关注"
+    }
+   ]
+  },
+  {
+   "domain": "安全与对齐",
+   "angle": "机制解释",
+   "title": "Google 限制用 Gemini 破解常用加密方案",
+   "paragraphs": [
+    {
+     "text": "Google DeepMind 宣布，开始在最新的 Gemini 模型上启用新的防护措施，防止模型被用来破解广泛使用的加密方案。首批涉及 Carbon 和 Neon 两个模型。公司还将更新生成式 AI 禁止用途政策，写明不得用其模型削弱常用加密技术的安全性。",
+     "refs": [
+      "c626a9c"
+     ]
+    },
+    {
+     "text": "限制针对三类用途：破解常用加密方案，削弱加密所依赖的困难性假设，以及以影响加密的方式缩小计算复杂性类别之间的差距。把代码迁移到后量子加密、做安全审查、学习密码学和验证数学证明，仍然可以使用 Gemini。Google 预计只有少量非常具体的请求会受影响，也承认可能出现不必要的拒绝，会继续调整。",
+     "refs": [
+      "c626a9c",
+      "c20ffc8"
+     ]
+    },
+    {
+     "text": "Google 称，AI 在密码分析中的应用正在加快常用加密被破解的风险。本月早些时候，美国国家安全局等机构呼吁加快向后量子加密迁移，Google 表示已与另外七家 AI 实验室和互联网公司一起承诺支持。TechCrunch 报道，Anthropic 和 OpenAI 此前称，发现了保护互联网的部分加密技术存在弱点，但表示这些弱点不会立即威胁公众。",
+     "refs": [
+      "c626a9c",
+      "c20ffc8"
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "id": "c626a9c",
+     "title": "Dedicated cryptanalysis safeguards for Gemini",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+     "source": "Google DeepMind",
+     "publisher": "Google DeepMind",
+     "published_at": "2026-12-27T14:50:31+00:00",
+     "score": 73.5,
+     "score_parts": {
+      "cross_source": 21.0,
+      "heat": 22.9,
+      "authority": 25.0,
+      "recency": 4.6
+     },
+     "pool": "重点关注"
+    },
+    {
+     "id": "c20ffc8",
+     "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+     "source": "TechCrunch",
+     "publisher": "TechCrunch",
+     "published_at": "2026-12-27T19:32:22+00:00",
+     "score": 48.8,
+     "score_parts": {
+      "cross_source": 21.0,
+      "heat": 0.0,
+      "authority": 22.5,
+      "recency": 5.3
+     },
+     "pool": "重点关注"
+    }
+   ]
+  }
+ ],
+ "briefs": [
+  {
+   "id": "c3f6abb",
+   "title": "Mistral 披露 Vibe 沙箱遭未授权访问",
+   "text": "Mistral AI 通知受影响客户，有第三方访问了少量在 11 月 3 日和 4 日创建的 Vibe 沙箱，建议更换其中存放的密钥。公司称攻击在数小时内得到控制，未说明受影响的客户数量。",
+   "source": {
+    "id": "c3f6abb",
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "source": "Hacker News",
+    "publisher": "bleepingcomputer.com",
+    "published_at": "2026-12-28T18:06:20+00:00",
+    "score": 45.8,
+    "score_parts": {
+     "cross_source": 0,
+     "heat": 20.8,
+     "authority": 10.0,
+     "recency": 15.0
+    },
+    "pool": "重点关注"
+   }
+  },
+  {
+   "id": "cc35754",
+   "title": "中国 50 多家支付公司据报遭 AI 辅助攻击",
+   "text": "TechCrunch 援引财新报道，圣诞节当周，中国有 50 多家第三方支付公司遭到 AI 辅助的网络攻击，至少一家损失数十万美元。攻击是否利用了软件漏洞、用了哪些 AI 工具，目前还不清楚。",
+   "source": {
+    "id": "cc35754",
+    "title": "Asia-Pacific ends 2026 on high cyber alert",
+    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "source": "TechCrunch",
+    "publisher": "TechCrunch",
+    "published_at": "2026-12-27T17:00:00+00:00",
+    "score": 27.4,
+    "score_parts": {
+     "cross_source": 0,
+     "heat": 0.0,
+     "authority": 22.5,
+     "recency": 4.9
+    },
+    "pool": "值得关注"
+   }
+  },
+  {
+   "id": "c758f55",
+   "title": "12 月已发现近 1.9 万个安全漏洞",
+   "text": "据 Epoch AI 统计，本月至今发现近 19000 个安全漏洞，去年同期约为 5400 个。美国劳工统计局预计，信息安全分析师岗位未来十年增长 21%，全部职业的平均增幅为 3%。",
+   "source": {
+    "id": "c758f55",
+    "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "source": "TechCrunch",
+    "publisher": "TechCrunch",
+    "published_at": "2026-12-28T22:30:28+00:00",
+    "score": 37.5,
+    "score_parts": {
+     "cross_source": 0,
+     "heat": 0.0,
+     "authority": 22.5,
+     "recency": 15.0
+    },
+    "pool": "值得关注"
+   }
+  },
+  {
+   "id": "c38a3b7",
+   "title": "LLaDA3.0-Live 开源全双工语音模型",
+   "text": "论文介绍了开源语音对话模型 LLaDA3.0-Live，可以边听边说，并处理停顿、附和与打断。它的语言主干为 7.9B 参数的混合专家模型，每次激活 1.3B。搜索等任务在后台执行，不中断对话。",
+   "source": {
+    "id": "c38a3b7",
+    "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+    "url": "https://huggingface.co/papers/2612.44721",
+    "source": "Hugging Face Papers",
+    "publisher": "Hugging Face Papers",
+    "published_at": "2026-12-27T19:00:00+00:00",
+    "score": 37.2,
+    "score_parts": {
+     "cross_source": 0,
+     "heat": 19.5,
+     "authority": 12.5,
+     "recency": 5.2
+    },
+    "pool": "值得关注"
+   }
+  },
+  {
+   "id": "c63fa80",
+   "title": "开发者在单台 GB10 上运行 510 GB 模型",
+   "text": "一名开发者改造开源引擎，在内存为 128 GB 的 GB10 上运行 DeepSeek V4.1-Flash-1214，压缩权重，并把一部分放在固态硬盘中。混合测试的速度从每秒 12.4 个 token 提高到 37.3 个。",
+   "source": {
+    "id": "c63fa80",
+    "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+    "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+    "source": "Hacker News",
+    "publisher": "runtimenotes.com",
+    "published_at": "2026-12-27T22:55:25+00:00",
+    "score": 33.4,
+    "score_parts": {
+     "cross_source": 0,
+     "heat": 17.5,
+     "authority": 10.0,
+     "recency": 5.9
+    },
+    "pool": "值得关注"
+   }
+  },
+  {
+   "id": "c2317c0",
+   "title": "Meta 回顾开源设计系统 Astryx 半年进展",
+   "text": "Meta 于 2026 年 6 月开源设计系统 Astryx，供人和 AI 代理搭建界面。截至 12 月 15 日，项目在 GitHub 上获得超过 3.6 万颗星，核心包 6 月 18 日以来下载超过 770 万次。",
+   "source": {
+    "id": "c2317c0",
+    "title": "Astryx: Building a Design System With the Community",
+    "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+    "source": "Meta Engineering",
+    "publisher": "Meta Engineering",
+    "published_at": "2026-12-28T17:00:17+00:00",
+    "score": 37.5,
+    "score_parts": {
+     "cross_source": 0,
+     "heat": 0.0,
+     "authority": 22.5,
+     "recency": 15.0
+    },
+    "pool": "值得关注"
+   }
+  }
+ ],
+ "others": [
+  {
+   "id": "cb7d634",
+   "title": "The Mind of a DeepSeek Engineer",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "source": "Hacker News",
+   "publisher": "fredgao.com",
+   "published_at": "2026-12-28T19:51:59+00:00",
+   "score": 50.0,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 25.0,
+    "authority": 10.0,
+    "recency": 15.0
+   },
+   "pool": "重点关注",
+   "title_only": false
+  },
+  {
+   "id": "cebb8d2",
+   "title": "SomebodyGPT – Humans Replace AI",
+   "url": "https://somebodygpt.com/",
+   "source": "Hacker News",
+   "publisher": "somebodygpt.com",
+   "published_at": "2026-12-28T12:39:41+00:00",
+   "score": 49.8,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 24.8,
+    "authority": 10.0,
+    "recency": 15.0
+   },
+   "pool": "重点关注",
+   "title_only": false
+  },
+  {
+   "id": "cb21231",
+   "title": "Every \"rogue AI\" incident was prompted to go rogue",
+   "url": "https://emeraldbook.org/news/dec-2526-2/",
+   "source": "Hacker News",
+   "publisher": "emeraldbook.org",
+   "published_at": "2026-12-29T04:13:21+00:00",
+   "score": 49.3,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 24.3,
+    "authority": 10.0,
+    "recency": 15.0
+   },
+   "pool": "重点关注",
+   "title_only": false
+  },
+  {
+   "id": "c6b86f5",
+   "title": "Tell HN: I am still not convinced",
+   "url": "https://news.ycombinator.com/item?id=51092820",
+   "source": "Hacker News",
+   "publisher": "news.ycombinator.com",
+   "published_at": "2026-12-28T19:28:44+00:00",
+   "score": 49.1,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 24.1,
+    "authority": 10.0,
+    "recency": 15.0
+   },
+   "pool": "重点关注",
+   "title_only": false
+  },
+  {
+   "id": "c72fa52",
+   "title": "AI is making everything sound the same",
+   "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+   "source": "Hacker News",
+   "publisher": "thereader.mitpress.mit.edu",
+   "published_at": "2026-12-29T05:47:47+00:00",
+   "score": 45.3,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 20.3,
+    "authority": 10.0,
+    "recency": 15.0
+   },
+   "pool": "重点关注",
+   "title_only": true
+  },
+  {
+   "id": "c6952d3",
+   "title": "Ask HN: What's your optimistic take on software engineering going forward?",
+   "url": "https://news.ycombinator.com/item?id=51088098",
+   "source": "Hacker News",
+   "publisher": "news.ycombinator.com",
+   "published_at": "2026-12-28T14:30:45+00:00",
+   "score": 45.2,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 20.2,
+    "authority": 10.0,
+    "recency": 15.0
+   },
+   "pool": "重点关注",
+   "title_only": false
+  },
+  {
+   "id": "cc39539",
+   "title": "Inference Cooperative",
+   "url": "https://inference.coop/",
+   "source": "Hacker News",
+   "publisher": "inference.coop",
+   "published_at": "2026-12-29T00:18:46+00:00",
+   "score": 43.1,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 18.1,
+    "authority": 10.0,
+    "recency": 15.0
+   },
+   "pool": "值得关注",
+   "title_only": false
+  },
+  {
+   "id": "cf13e02",
+   "title": "Claude Desktop ran hidden system checks on users' PCs",
+   "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
+   "source": "Hacker News",
+   "publisher": "neowin.net",
+   "published_at": "2026-12-28T18:51:26+00:00",
+   "score": 43.0,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 18.0,
+    "authority": 10.0,
+    "recency": 15.0
+   },
+   "pool": "值得关注",
+   "title_only": true
+  },
+  {
+   "id": "ce857e1",
+   "title": "Doomerism is more exhausting than AI",
+   "url": "https://news.ycombinator.com/item?id=51089986",
+   "source": "Hacker News",
+   "publisher": "news.ycombinator.com",
+   "published_at": "2026-12-28T16:29:37+00:00",
+   "score": 42.9,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 17.9,
+    "authority": 10.0,
+    "recency": 15.0
+   },
+   "pool": "值得关注",
+   "title_only": false
+  },
+  {
+   "id": "c7ada39",
+   "title": "AI will go down as the worst invention by humankind",
+   "url": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/",
+   "source": "Hacker News",
+   "publisher": "ivanca.github.io",
+   "published_at": "2026-12-28T13:25:04+00:00",
+   "score": 42.7,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 17.7,
+    "authority": 10.0,
+    "recency": 15.0
+   },
+   "pool": "值得关注",
+   "title_only": false
+  },
+  {
+   "id": "caee40a",
+   "title": "American companies must protect 'open-weight' AI from regulatory capture",
+   "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+   "source": "Hacker News",
+   "publisher": "fortune.com",
+   "published_at": "2026-12-28T23:38:45+00:00",
+   "score": 42.5,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 17.5,
+    "authority": 10.0,
+    "recency": 15.0
+   },
+   "pool": "值得关注",
+   "title_only": false
+  },
+  {
+   "id": "c24ff37",
+   "title": "I'm Exhausted",
+   "url": "https://news.ycombinator.com/item?id=51083345",
+   "source": "Hacker News",
+   "publisher": "news.ycombinator.com",
+   "published_at": "2026-12-28T07:38:47+00:00",
+   "score": 42.2,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 25.0,
+    "authority": 10.0,
+    "recency": 7.2
+   },
+   "pool": "值得关注",
+   "title_only": false
+  },
+  {
+   "id": "c2962f1",
+   "title": "6 ways to stick to your 2027 resolutions with Search",
+   "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "source": "Google AI",
+   "publisher": "Google AI",
+   "published_at": "2026-12-28T16:00:00+00:00",
+   "score": 40.0,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 0.0,
+    "authority": 25.0,
+    "recency": 15.0
+   },
+   "pool": "值得关注",
+   "title_only": false
+  },
+  {
+   "id": "c97a6de",
+   "title": "AI debt insurance cost surges to record level",
+   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "source": "Hacker News",
+   "publisher": "ft.com",
+   "published_at": "2026-12-27T19:28:49+00:00",
+   "score": 38.5,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 23.2,
+    "authority": 10.0,
+    "recency": 5.3
+   },
+   "pool": "值得关注",
+   "title_only": true
+  },
+  {
+   "id": "c72209a",
+   "title": "AI in 2050: Three obsessions and a utopia",
+   "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+   "source": "Hacker News",
+   "publisher": "royalsociety.org",
+   "published_at": "2026-12-28T00:19:36+00:00",
+   "score": 38.4,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 22.4,
+    "authority": 10.0,
+    "recency": 6.1
+   },
+   "pool": "值得关注",
+   "title_only": true
+  },
+  {
+   "id": "cef8ec7",
+   "title": "2026 was the year that AI changed security forever",
+   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "source": "Ars Technica",
+   "publisher": "Ars Technica",
+   "published_at": "2026-12-28T13:00:38+00:00",
+   "score": 37.5,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 0.0,
+    "authority": 22.5,
+    "recency": 15.0
+   },
+   "pool": "值得关注",
+   "title_only": false
+  },
+  {
+   "id": "cf1ea88",
+   "title": "Can a word-guessing game keep AI under control?",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "source": "TechCrunch",
+   "publisher": "TechCrunch",
+   "published_at": "2026-12-28T21:27:00+00:00",
+   "score": 37.5,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 0.0,
+    "authority": 22.5,
+    "recency": 15.0
+   },
+   "pool": "值得关注",
+   "title_only": false
+  },
+  {
+   "id": "ccf4704",
+   "title": "I’m ready to hand my inbox over to AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "source": "The Verge",
+   "publisher": "The Verge",
+   "published_at": "2026-12-28T13:00:00+00:00",
+   "score": 37.5,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 0.0,
+    "authority": 22.5,
+    "recency": 15.0
+   },
+   "pool": "值得关注",
+   "title_only": false
+  },
+  {
+   "id": "cd95c6a",
+   "title": "Math Drama Is Officially the Sexiest Drama",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+   "source": "Wired",
+   "publisher": "Wired",
+   "published_at": "2026-12-28T11:00:00+00:00",
+   "score": 37.5,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 0.0,
+    "authority": 22.5,
+    "recency": 15.0
+   },
+   "pool": "值得关注",
+   "title_only": false
+  },
+  {
+   "id": "cf9511d",
+   "title": "The AI race to where?",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+   "source": "The Verge",
+   "publisher": "The Verge",
+   "published_at": "2026-12-28T12:00:00+00:00",
+   "score": 37.5,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 0.0,
+    "authority": 22.5,
+    "recency": 15.0
+   },
+   "pool": "值得关注",
+   "title_only": false
+  },
+  {
+   "id": "c7eab84",
+   "title": "The year AI broke our faith in the written world",
+   "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "source": "The Verge",
+   "publisher": "The Verge",
+   "published_at": "2026-12-28T12:30:00+00:00",
+   "score": 37.5,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 0.0,
+    "authority": 22.5,
+    "recency": 15.0
+   },
+   "pool": "值得关注",
+   "title_only": false
+  },
+  {
+   "id": "c20ef8f",
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "source": "TechCrunch",
+   "publisher": "TechCrunch",
+   "published_at": "2026-12-28T20:33:01+00:00",
+   "score": 37.5,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 0.0,
+    "authority": 22.5,
+    "recency": 15.0
+   },
+   "pool": "值得关注",
+   "title_only": false
+  },
+  {
+   "id": "c6a91f4",
+   "title": "Things AI won't do in 2027",
+   "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+   "source": "Hacker News",
+   "publisher": "arnoldkling.substack.com",
+   "published_at": "2026-12-27T19:18:59+00:00",
+   "score": 35.9,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 20.6,
+    "authority": 10.0,
+    "recency": 5.3
+   },
+   "pool": "值得关注",
+   "title_only": false
+  },
+  {
+   "id": "ca22bfa",
+   "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+   "url": "https://echo.ls/smb1-ace/",
+   "source": "Hacker News",
+   "publisher": "echo.ls",
+   "published_at": "2026-12-28T00:21:13+00:00",
+   "score": 35.5,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 19.5,
+    "authority": 10.0,
+    "recency": 6.1
+   },
+   "pool": "值得关注",
+   "title_only": false
+  },
+  {
+   "id": "cc84e67",
+   "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+   "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+   "source": "GitHub Blog AI",
+   "publisher": "GitHub Blog AI",
+   "published_at": "2026-12-28T16:00:00+00:00",
+   "score": 35.0,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 0.0,
+    "authority": 20.0,
+    "recency": 15.0
+   },
+   "pool": "值得关注",
+   "title_only": false
+  },
+  {
+   "id": "c5fdbf7",
+   "title": "Time for Anthropic to Build the Tower",
+   "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+   "source": "Hacker News",
+   "publisher": "kevin.burke.dev",
+   "published_at": "2026-12-28T03:57:44+00:00",
+   "score": 35.0,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 18.3,
+    "authority": 10.0,
+    "recency": 6.6
+   },
+   "pool": "值得关注",
+   "title_only": false
+  },
+  {
+   "id": "ca0e3e3",
+   "title": "Ask HN: What software is made by humans?",
+   "url": "https://news.ycombinator.com/item?id=51073954",
+   "source": "Hacker News",
+   "publisher": "news.ycombinator.com",
+   "published_at": "2026-12-27T14:08:15+00:00",
+   "score": 32.9,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 18.4,
+    "authority": 10.0,
+    "recency": 4.5
+   },
+   "pool": "值得关注",
+   "title_only": false
+  },
+  {
+   "id": "c60a6b5",
+   "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+   "url": "https://latent.space/p/ai-media-2026/",
+   "source": "Latent Space",
+   "publisher": "Latent Space",
+   "published_at": "2026-12-28T15:00:00+00:00",
+   "score": 27.5,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 0.0,
+    "authority": 12.5,
+    "recency": 15.0
+   },
+   "pool": "值得关注",
+   "title_only": false
+  },
+  {
+   "id": "cb6180c",
+   "title": "Vibe Printing Is the Future of Manufacturing",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+   "source": "Wired",
+   "publisher": "Wired",
+   "published_at": "2026-12-27T11:00:00+00:00",
+   "score": 26.5,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 0.0,
+    "authority": 22.5,
+    "recency": 4.0
+   },
+   "pool": "值得关注",
+   "title_only": false
+  },
+  {
+   "id": "c26270e",
+   "title": "It’s Official. I’m a Widget Guy Now",
+   "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+   "source": "Wired",
+   "publisher": "Wired",
+   "published_at": "2026-12-27T10:30:00+00:00",
+   "score": 26.4,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 0.0,
+    "authority": 22.5,
+    "recency": 3.9
+   },
+   "pool": "值得关注",
+   "title_only": false
+  },
+  {
+   "id": "ce47576",
+   "title": "Endings and Beginnings",
+   "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+   "source": "Simon Willison",
+   "publisher": "Simon Willison",
+   "published_at": "2026-12-27T11:54:04+00:00",
+   "score": 19.1,
+   "score_parts": {
+    "cross_source": 0,
+    "heat": 0.0,
+    "authority": 15.0,
+    "recency": 4.1
+   },
+   "pool": "值得关注",
+   "title_only": false
+  }
+ ],
+ "omitted": 11,
+ "shortfall_reason": ""
+}
